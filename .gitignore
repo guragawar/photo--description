@@ -1,0 +1,34 @@
+# Environment & Secrets
+.env
+*.env
+backend/.env
+
+# Logs
+*.log
+backend/backend.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# Build & Cache
+frontend/build/
+.cache/
+*.egg-info/
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

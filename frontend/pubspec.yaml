@@ -1,0 +1,26 @@
+name: ai_copy_generator
+description: A new Flutter project for AI multi-modal copy generation.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+  image_picker: ^1.0.0
+  provider: ^6.0.5
+  path_provider: ^2.1.0
+  web_socket_channel: ^2.4.0
+  camera: ^0.10.5
+  flutter_markdown: ^0.6.14
+  http_parser: ^4.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
